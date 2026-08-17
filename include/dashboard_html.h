@@ -1,3 +1,12 @@
+/**
+ * @file dashboard_html.h
+ * @brief Embedded dark-mode web dashboard UI for ByteBites stored in PROGMEM.
+ * 
+ * @author Gabriel Martin G. Guillergan (@chwhiz)
+ * @date August 3, 2026
+ * @see https://github.com/chwhiz/ByteBites
+ */
+
 #ifndef DASHBOARD_HTML_H
 #define DASHBOARD_HTML_H
 

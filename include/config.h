@@ -1,3 +1,12 @@
+/**
+ * @file config.h
+ * @brief Hardware pinouts, system timing, network configurations, and state definitions for ByteBites.
+ * 
+ * @author Gabriel Martin G. Guillergan (@chwhiz)
+ * @date August 3, 2026
+ * @see https://github.com/chwhiz/ByteBites
+ */
+
 #ifndef CONFIG_H
 #define CONFIG_H
 
@@ -37,8 +46,8 @@ const unsigned long BIN_OPEN_DURATION = 3000; // 3 seconds auto-close
 // ==========================================
 // 3. NETWORK CONFIGURATION
 // ==========================================
-const char* STA_SSID = "SSID";
-const char* STA_PASS = "PASSWORD"; // Add password if required
+const char* STA_SSID = "Gabiran_IoT";
+const char* STA_PASS = "IoTVLAN30"; // Add password if required
 
 const char* AP_SSID  = "ByteBites";
 const char* AP_PASS  = "Group5ofICT12-01";

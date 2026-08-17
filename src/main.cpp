@@ -1,4 +1,14 @@
-
+/**
+ * @file main.cpp
+ * @brief Core application entry point and logic for ByteBites Smart Canteen System.
+ * 
+ * Handles hardware drivers (I2C LCD, Servo, HC-SR04, LEDs, Buzzer), Wi-Fi setup (STA/SoftAP),
+ * and REST API endpoints via ESPAsyncWebServer.
+ * 
+ * @author Gabriel Martin G. Guillergan (@chwhiz)
+ * @date August 3, 2026
+ * @see https://github.com/chwhiz/ByteBites
+ */
 
 #include <Arduino.h>
 #include <WiFi.h>
