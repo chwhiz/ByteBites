@@ -91,7 +91,7 @@ The embedded web server exposes several JSON endpoints:
 ### Setup Steps
 1. **Clone Repository**:
    ```bash
-   git clone https://github.com/chwhiz/ByteBites.git
+   git clone https://github.com/gmguillergan/ByteBites.git
    cd ByteBites
    ```
 
@@ -142,7 +142,7 @@ ByteBites/
 
 | Member Name | Project Role |
 | :--- | :--- |
-| [**Gabriel Martin G. Guillergan**](https://github.com/chwhiz) | Project Manager / Technology Specialist |
+| [**Gabriel Martin G. Guillergan**](https://github.com/gmguillergan) | Project Manager / Technology Specialist |
 | **Ribhecca Brielle J. Azares** | Documentation Leader |
 | **Jazmine Iris A. Bobon** | Quality Assurance Officer |
 | **Keno C. Cabayacruz** | Assistant Builder / Logistics |

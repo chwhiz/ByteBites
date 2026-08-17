@@ -2,9 +2,9 @@
  * @file config.h
  * @brief Hardware pinouts, system timing, network configurations, and state definitions for ByteBites.
  * 
- * @author Gabriel Martin G. Guillergan (@chwhiz)
+ * @author Gabriel Martin G. Guillergan (@gmguillergan)
  * @date August 3, 2026
- * @see https://github.com/chwhiz/ByteBites
+ * @see https://github.com/gmguillergan/ByteBites
  */
 
 #ifndef CONFIG_H

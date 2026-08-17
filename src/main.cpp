@@ -5,9 +5,9 @@
  * Handles hardware drivers (I2C LCD, Servo, HC-SR04, LEDs, Buzzer), Wi-Fi setup (STA/SoftAP),
  * and REST API endpoints via ESPAsyncWebServer.
  * 
- * @author Gabriel Martin G. Guillergan (@chwhiz)
+ * @author Gabriel Martin G. Guillergan (@gmguillergan)
  * @date August 3, 2026
- * @see https://github.com/chwhiz/ByteBites
+ * @see https://github.com/gmguillergan/ByteBites
  */
 
 #include <Arduino.h>
