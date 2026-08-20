@@ -51,7 +51,7 @@ If you discover a security issue or potential vulnerability in ByteBites, please
 ### Contact Channels
 
 - **Primary Email**: [riel@gmguillergan.com](mailto:riel@gmguillergan.com)
-- **Keybase**: [gmguillergan](https://keybase.io/gmguillergan) *(Encrypted Chat & Messages)*
+- **Keybase**: [gmguillergan](https://keybase.io/gmguillergan)
 - **PGP Key ID**: `CC6EFF965CC439DD`
 - **PGP Key URL**: [https://github.com/gmguillergan.gpg](https://github.com/gmguillergan.gpg)
 
