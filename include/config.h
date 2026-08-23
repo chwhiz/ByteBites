@@ -34,7 +34,7 @@ const uint8_t TABLE_LEDS[8] = {14, 18, 27, 26, 25, 32, 33, 17};
 #define ULTRASONIC_TRIG_PIN          23 // Trigger output pin
 #define ULTRASONIC_ECHO_PIN          4  // Echo input pin
 #define SERVO_OPEN_ANGLE_DEFAULT     90
-#define SERVO_CLOSED_ANGLE_DEFAULT   10
+#define SERVO_CLOSED_ANGLE_DEFAULT   15
 #define ULTRASONIC_THRESHOLD_DEF     5  // 5 cm default trigger distance
 
 // ==========================================
